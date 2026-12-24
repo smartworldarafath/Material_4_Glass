@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="214" height="34" viewBox="0 0 214 34" role="img" aria-label="Compose BOM: 2026.12.00">
+  <defs>
+    <linearGradient id="g-badge-compose-dark-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.62"/>
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="g-badge-compose-dark-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+      <stop offset="38%" stop-color="#7DD3FC" stop-opacity="0.32"/>
+      <stop offset="70%" stop-color="#E879F9" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.62"/>
+    </linearGradient>
+    <linearGradient id="g-badge-compose-dark-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="g-badge-compose-dark-clip">
+      <rect x="0.75" y="0.75" width="212.5" height="32.5" rx="17"/>
+    </clipPath>
+    <radialGradient id="g-badge-compose-dark-orb" cx="18%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- Soft elevation shadow -->
+  <rect x="1" y="2" width="212" height="32" rx="17" fill="#000000" opacity="0.45"/>
+  <!-- Refracted glass body -->
+  <rect x="0.75" y="0.75" width="212.5" height="32.5" rx="17" fill="url(#g-badge-compose-dark-fill)"/>
+  <g clip-path="url(#g-badge-compose-dark-clip)">
+    <!-- Internal accent refraction bloom -->
+    <ellipse cx="42" cy="11" rx="81" ry="30" fill="url(#g-badge-compose-dark-orb)"/>
+    <!-- Chromatic aberration micro-fringe -->
+    <rect x="1.8" y="1.8" width="210.4" height="30.4" rx="16" fill="none" stroke="#67E8F9" stroke-opacity="0.18" stroke-width="0.9"/>
+    <rect x="2.2" y="1.4" width="209.6" height="31.2" rx="16" fill="none" stroke="#E879F9" stroke-opacity="0.14" stroke-width="0.8"/>
+    <!-- Top specular glass sheen -->
+    <rect x="2" y="1.2" width="210" height="15.6" rx="16" fill="url(#g-badge-compose-dark-sheen)"/>
+  </g>
+  <!-- Beveled specular rim -->
+  <rect x="0.75" y="0.75" width="212.5" height="32.5" rx="17" fill="none" stroke="url(#g-badge-compose-dark-rim)" stroke-width="1.25"/>
+  <!-- Icon -->
+  <g transform="translate(12, 9.5) scale(0.625)">
+    <polygon points="12 2 2 7 12 12 22 7 12 2" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round"/><polyline points="2 12 12 17 22 12" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round"/><polyline points="2 17 12 22 22 17" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <!-- Label -->
+  <text x="35.0" y="21.2" font-family="'Segoe UI', 'Google Sans', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11" font-weight="500" fill="#CBD5E1">Compose BOM</text>
+  <!-- Divider -->
+  <line x1="123.2" y1="9" x2="123.2" y2="25" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+  <!-- Value -->
+  <text x="133.2" y="21.2" font-family="'Segoe UI', 'Google Sans', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="700" fill="#F8FAFC">2026.12.00</text>
+</svg>

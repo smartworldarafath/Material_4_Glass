@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Material 4 Glass"
+message: "If you reference this project, please cite Material 4 Glass and the upstream Rahkeen/MaterialGlass repository."
+type: software
+authors:
+  - alias: "smartworldarafath"
+    name: "Arafath Rahman"
+  - alias: "Rahkeen"
+    name: "Rahkeen (Upstream Author of MaterialGlass)"
+repository-code: "https://github.com/smartworldarafath/Material_4_Glass"
+url: "https://github.com/smartworldarafath/Material_4_Glass"
+license: "MIT"
+abstract: "An open-source Android Jetpack Compose exploration blending Material 3 Expressive shapes, color roles, and spring physics with real-time Liquid Glass optics rendered via a single-pass AGSL RuntimeShader."
+keywords:
+  - android
+  - jetpack-compose
+  - material-3-expressive
+  - liquid-glass
+  - agsl
+  - runtime-shader
+  - sdf
+  - glassmorphism
+  - kotlin
+  - ui-components

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="199" height="48" viewBox="0 0 199 48" role="img" aria-label="Upstream Source — Rahkeen/MaterialGlass">
+  <defs>
+    <linearGradient id="b-btn-source-dark-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#1E293B" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="b-btn-source-dark-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.75"/>
+      <stop offset="45%" stop-color="#2DD4BF" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.50"/>
+    </linearGradient>
+    <linearGradient id="b-btn-source-dark-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="b-btn-source-dark-clip">
+      <rect x="0.8" y="0.8" width="197.4" height="46.4" rx="18"/>
+    </clipPath>
+  </defs>
+  <rect x="1.5" y="3" width="196" height="45" rx="18" fill="#000000" opacity="0.40"/>
+  <rect x="0.8" y="0.8" width="197.4" height="46.4" rx="18" fill="url(#b-btn-source-dark-fill)"/>
+  <g clip-path="url(#b-btn-source-dark-clip)">
+    <ellipse cx="31" cy="12" rx="64" ry="34" fill="#2DD4BF" opacity="0.25"/>
+    <rect x="2" y="2" width="195" height="44" rx="17" fill="none" stroke="#67E8F9" stroke-opacity="0.22" stroke-width="1"/>
+    <rect x="2.5" y="1.4" width="194" height="21.6" rx="17" fill="url(#b-btn-source-dark-sheen)"/>
+  </g>
+  <rect x="0.8" y="0.8" width="197.4" height="46.4" rx="18" fill="none" stroke="url(#b-btn-source-dark-rim)" stroke-width="1.35"/>
+  <!-- Glass icon well -->
+  <rect x="16" y="10" width="28" height="28" rx="10" fill="#2DD4BF" fill-opacity="0.24" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1"/>
+  <g transform="translate(22, 16) scale(0.67)">
+    <path d="M7 17 17 7M7 7h10v10" fill="none" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="54" y="22.5" font-family="'Segoe UI', 'Google Sans', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Upstream Source</text>
+  <text x="54" y="36.5" font-family="'Segoe UI', 'Google Sans', Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-size="10" font-weight="500" fill="#94A3B8">Rahkeen/MaterialGlass</text>
+</svg>

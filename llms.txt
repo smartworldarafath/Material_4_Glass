@@ -1,0 +1,37 @@
+# Material 4 Glass
+
+> Open-source Android Jetpack Compose exploration combining Material 3 Expressive design with real-time Liquid Glass optics via a single-pass AGSL RuntimeShader. Mirrored and enhanced from Rahkeen/MaterialGlass (MIT License).
+
+## Key Facts
+- Repository: https://github.com/smartworldarafath/Material_4_Glass
+- Upstream Origin: https://github.com/Rahkeen/MaterialGlass
+- License: MIT
+- Platform: Android 14+ (minSdk 34, targetSdk 37, compileSdk 37.1)
+- Language & UI: Kotlin 2.3.21, Jetpack Compose BOM 2026.12.00, Material 3 1.5.0
+- Build Tool: Android Gradle Plugin (AGP) 9.3.0
+- Libraries: MaterialKolor 5.0.1, Coil 3.5.0, Media3 ExoPlayer 1.11.1
+- Rendering: Single-pass AGSL RuntimeShader with smooth-union signed distance field (SDF), beveled refraction (strength 100), extrusion (6dp), chromatic aberration (32), and backdrop blur (2dp)
+- Status: Experimental design exploration / reference sample (not a production library)
+
+## Components (7)
+- GlassSplitButton: Icon and label with trailing toggle in five sizes
+- GlassButtonGroup: Connected single- or multi-select toggle group
+- GlassIconButton: Single refractive glass icon button (narrow, default, wide)
+- GlassFabMenu: Expandable FAB menu where items bead out via travel-bell SDF merging
+- GlassHorizontalFloatingToolbar: Pill toolbar that tucks its FAB in and out
+- GlassMediaControls: 96dp playback controls where play shoots out replay and forward
+- GlassRadialMenu: Long-press radial fan menu with sticky sweep hit-testing
+
+## Sample Scenes & Sandboxes
+- Showcase Scenes: Pinboard, Photos, MediaPlayer, Camera, Lineup
+- Component Sandboxes: SplitButton, ButtonGroup, IconButton, FabMenu, FloatingToolbar, MediaControls, RadialMenu
+- Launch command: `adb shell am start -n dev.supergooey.materialglass/.MainActivity --es scene <Name>`
+
+## Documentation
+- [README](README.md): Overview, quickstart, usage examples, FAQ, and badges
+- [Appearance Guide](docs/appearance.md): Color roles, shapes, sizes, and optical defaults
+- [Motion Guide](docs/motion.md): Actor/reactor spring physics, SDF travel merge, press choreography
+- [Architecture Overview](docs/architecture.md): Layer breakdown of GlassScope, GlassShader, and UI modules
+- [Component Reference](docs/components.md): Detailed guide to all 7 glass components and scene launchers
+- [License](LICENSE): MIT License
+- [Citation](CITATION.cff): Citation metadata
