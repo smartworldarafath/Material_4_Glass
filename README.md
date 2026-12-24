@@ -15,47 +15,26 @@
   <a href="https://github.com/Rahkeen/MaterialGlass"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/btn-source.svg"><img src="docs/badges/light/btn-source.svg" alt="View Upstream Rahkeen/MaterialGlass Repository" height="48"></picture></a>
 </p>
 
-<!-- Row 1: Core Android & Compose Stack (Material Glass Pills) -->
+<!-- Row 1: Core Stack (Material Glass Pills) -->
 <p align="center">
   <a href="#-requirements--quickstart"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-android.svg"><img src="docs/badges/light/badge-android.svg" alt="Platform: Android 14+ API 34 to 37" height="34"></picture></a>
   <a href="gradle/libs.versions.toml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-kotlin.svg"><img src="docs/badges/light/badge-kotlin.svg" alt="Kotlin 2.3.21" height="34"></picture></a>
   <a href="gradle/libs.versions.toml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-compose.svg"><img src="docs/badges/light/badge-compose.svg" alt="Jetpack Compose BOM 2026.12.00" height="34"></picture></a>
-  <a href="docs/appearance.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-m3e.svg"><img src="docs/badges/light/badge-m3e.svg" alt="Design System: Material 3 Expressive" height="34"></picture></a>
   <a href="app/src/main/java/dev/supergooey/materialglass/glass/GlassShader.kt"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-agsl.svg"><img src="docs/badges/light/badge-agsl.svg" alt="Shader: AGSL RuntimeShader" height="34"></picture></a>
 </p>
 
-<!-- Row 2: Optical Physics & Motion Design -->
+<!-- Row 2: Design, Components & License -->
 <p align="center">
-  <a href="#-how-the-agsl-liquid-glass-shader-works"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-sdf.svg"><img src="docs/badges/light/badge-sdf.svg" alt="Geometry: Smooth-Union SDF" height="34"></picture></a>
-  <a href="docs/appearance.md#glass"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-refraction.svg"><img src="docs/badges/light/badge-refraction.svg" alt="Optics: Bevel Refraction" height="34"></picture></a>
-  <a href="docs/appearance.md#glass"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-aberration.svg"><img src="docs/badges/light/badge-aberration.svg" alt="Dispersion: Chromatic Fringe 32" height="34"></picture></a>
-  <a href="docs/motion.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-motion.svg"><img src="docs/badges/light/badge-motion.svg" alt="Physics: Actor and Reactor Springs" height="34"></picture></a>
-  <a href="gradle/libs.versions.toml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-kolor.svg"><img src="docs/badges/light/badge-kolor.svg" alt="Theming: MaterialKolor 5.0.1" height="34"></picture></a>
-</p>
-
-<!-- Row 3: Components, Scenes & Build Tooling -->
-<p align="center">
+  <a href="docs/appearance.md"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-m3e.svg"><img src="docs/badges/light/badge-m3e.svg" alt="Design System: Material 3 Expressive" height="34"></picture></a>
   <a href="#-component-library"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-components.svg"><img src="docs/badges/light/badge-components.svg" alt="7 Interactive Glass Components" height="34"></picture></a>
-  <a href="#-sample-scenes--sandboxes"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-scenes.svg"><img src="docs/badges/light/badge-scenes.svg" alt="4 Full Demo Scenes and 7 Sandboxes" height="34"></picture></a>
-  <a href="gradle/libs.versions.toml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-agp.svg"><img src="docs/badges/light/badge-agp.svg" alt="Android Gradle Plugin 9.3.0" height="34"></picture></a>
-  <a href="gradle/libs.versions.toml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-media3.svg"><img src="docs/badges/light/badge-media3.svg" alt="Media3 ExoPlayer 1.11.1" height="34"></picture></a>
-  <a href="gradle/libs.versions.toml"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-coil.svg"><img src="docs/badges/light/badge-coil.svg" alt="Coil Image Loading 3.5.0" height="34"></picture></a>
-</p>
-
-<!-- Row 4: License, AI Search & Provenance -->
-<p align="center">
   <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-license.svg"><img src="docs/badges/light/badge-license.svg" alt="MIT License" height="34"></picture></a>
-  <a href="llms.txt"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-ai-seo.svg"><img src="docs/badges/light/badge-ai-seo.svg" alt="AI Search Ready with llms.txt" height="34"></picture></a>
-  <a href="#-project-status"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-exploration.svg"><img src="docs/badges/light/badge-exploration.svg" alt="Status: Experimental Exploration" height="34"></picture></a>
   <a href="https://github.com/Rahkeen/MaterialGlass"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/badges/dark/badge-credit.svg"><img src="docs/badges/light/badge-credit.svg" alt="Origin: Rahkeen/MaterialGlass" height="34"></picture></a>
 </p>
 
 <!-- Live GitHub Metrics -->
 <p align="center">
-  <a href="https://github.com/smartworldarafath/Material_4_Glass/stargazers"><img src="https://img.shields.io/github/stars/smartworldarafath/Material_4_Glass?style=for-the-badge&logo=github&color=38bdf8&labelColor=0f172a" alt="GitHub Stars" /></a>
-  <a href="https://github.com/smartworldarafath/Material_4_Glass/network/members"><img src="https://img.shields.io/github/forks/smartworldarafath/Material_4_Glass?style=for-the-badge&logo=github&color=a855f7&labelColor=0f172a" alt="GitHub Forks" /></a>
-  <a href="https://github.com/smartworldarafath/Material_4_Glass/watchers"><img src="https://img.shields.io/github/watchers/smartworldarafath/Material_4_Glass?style=for-the-badge&logo=github&color=2dd4bf&labelColor=0f172a" alt="GitHub Watchers" /></a>
-  <a href="https://github.com/smartworldarafath/Material_4_Glass/commits/main"><img src="https://img.shields.io/github/last-commit/smartworldarafath/Material_4_Glass?style=for-the-badge&logo=git&color=34d399&labelColor=0f172a" alt="Last Commit" /></a>
+  <a href="https://github.com/smartworldarafath/Material_4_Glass/stargazers"><img src="https://img.shields.io/github/stars/smartworldarafath/Material_4_Glass?style=for-the-badge&logo=github&color=8a72b8&labelColor=131119" alt="GitHub Stars" /></a>
+  <a href="https://github.com/smartworldarafath/Material_4_Glass/commits/main"><img src="https://img.shields.io/github/last-commit/smartworldarafath/Material_4_Glass?style=for-the-badge&logo=git&color=6f9986&labelColor=131119" alt="Last Commit" /></a>
 </p>
 
 <p align="center">
